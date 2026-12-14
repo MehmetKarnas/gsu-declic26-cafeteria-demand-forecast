@@ -9,11 +9,11 @@ Galatasaray Üniversitesi yemekhanesinin **7–11 Aralık 2026** haftasındaki g
 ```text
 GSU_Declic26_Yemekhane_Tahmin/
 ├── Data/
-│   ├── yemekhane_kapi_gunluk_2023_2026.xlsx
-│   ├── personel_yemekhanesi_gunluk_2023_2026.xlsx
-│   ├── akademik_takvim_ve_tatiller_2023_2026.xlsx
-│   ├── yemek_menusu_2023_2026.xlsx
-│   ├── yemekhane_kapi_haftalik_2023_2026.xlsx
+│   ├── yemekhane_kapi_gunluk_2023_2026.xlsx   # yarışma verisi, depoya eklenmedi
+│   ├── personel_yemekhanesi_gunluk_2023_2026.xlsx   # yarışma verisi, depoya eklenmedi
+│   ├── akademik_takvim_ve_tatiller_2023_2026.xlsx   # yarışma verisi, depoya eklenmedi
+│   ├── yemek_menusu_2023_2026.xlsx   # yarışma verisi, depoya eklenmedi
+│   ├── yemekhane_kapi_haftalik_2023_2026.xlsx   # yarışma verisi, depoya eklenmedi
 │   ├── aralik_2026_menu_dis_veri.csv          # Dış veri: 7-11 Aralık resmi menüsü
 │   └── hava_durumu_cache.csv                  # Dış veri: Open-Meteo hava & biyometeoroloji
 ├── outputs/
@@ -29,7 +29,9 @@ GSU_Declic26_Yemekhane_Tahmin/
 
 ## Veri Notu
 
-Yarışma organizasyonunun sağladığı ham veri dosyaları (turnike/kapı girişleri, personel yemekhanesi sayıları, 2023-2026 menü ve akademik takvim) yarışma verisi olduğu için bu depoya **eklenmemiştir**. Depoda yalnızca açık kaynaklardan derlenen iki dış veri dosyası ve çıktılar yer alır. Bu nedenle `main.ipynb` ve `prod.ipynb`, ilgili dosyalar `Data/` klasörüne konmadan çalışmaz. Kod ve yöntem, sonuçlarla birlikte incelenebilir.
+Modelin **ana verisi, yarışma organizasyonunun sağladığı** yemekhane verileridir: turnike/kapı girişleri (günlük ve haftalık), personel yemekhanesi sayıları, 2023-2026 yemek menüsü ve akademik takvim. Bu dosyalar yarışma verisi olduğu için bu depoya **eklenmemiştir** (yukarıdaki ağaçta işaretli).
+
+Depoda yalnızca ek olarak kullandığım iki açık kaynak dış veri dosyası (Open-Meteo hava durumu ve resmî Aralık menüsü) ile çıktılar bulunur. Bu nedenle `main.ipynb` ve `prod.ipynb`, işaretli dosyalar `Data/` klasörüne konmadan çalışmaz. Kod, yöntem ve sonuçlar (notebook çıktıları, grafik) yine de incelenebilir.
 
 ---
 
